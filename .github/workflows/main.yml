@@ -113,10 +113,6 @@ jobs:
           arch: riscv64
         - os: linux
           arch: x86_64
-        - os: macos
-          arch: arm64
-        - os: macos
-          arch: x86_64
         - os: windows
           arch: AMD64
         - os: windows
